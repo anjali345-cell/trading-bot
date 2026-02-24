@@ -1,0 +1,8 @@
+2026-02-24 14:39:30,616 - TradingBot - INFO - Sending Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-24 14:39:33,254 - TradingBot - ERROR - Order Failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-24 14:40:53,983 - TradingBot - INFO - Sending Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-24 14:40:55,982 - TradingBot - INFO - Order Successful: 12518064512
+2026-02-24 14:41:18,015 - TradingBot - INFO - Sending Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.001, 'price': 50000.0, 'timeInForce': 'GTC'}
+2026-02-24 14:41:19,956 - TradingBot - ERROR - Order Failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-24 15:14:13,966 - TradingBot - INFO - Sending Order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.002}
+2026-02-24 15:14:16,244 - TradingBot - INFO - Order Successful: 12518844919
